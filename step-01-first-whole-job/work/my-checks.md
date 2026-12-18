@@ -1,0 +1,5 @@
+- **PAY-9035:** Bluebell Tea House paid 50.49 against INV-4247 (100.99), a part-payment leaving 50.50 open.
+- **PAY-9036:** Station Square Kiosks paid 401.05 against INV-4242 (281.05), an overpayment of 120.00.
+- **PAY-9039:** Sunny Side Diner paid INV-4215 (792.45) a second time, duplicating PAY-9001.
+- **PAY-9040:** Quarry Lane Café paid INV-4122 (152.91), which was already fully paid.
+- **PAY-9042:** Little Fern Café paid 212.40 against INV-9999, an invoice number that doesn't exist.
